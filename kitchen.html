@@ -1,0 +1,367 @@
+</html><!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TASTY......AHH</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background: url('kitchen.webp') no-repeat center center fixed;
+            background-size: cover;
+            color: black;
+        }
+
+        header {
+            background: rgba(51, 51, 51, 0.8);
+            padding: 10px 0;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+        }
+
+        section {
+            margin: 20px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 5px;
+            border: 2px solid rgba(51, 51, 51, 0.4);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        .menu-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            background: rgba(255, 255, 255, 0.3);
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .menu-item img {
+            width: 100px;
+            height: auto;
+            margin-right: 20px;
+        }
+
+        .price {
+            font-weight: bold;
+        }
+
+        .add-to-cart {
+            padding: 5px 10px;
+            background-color:rgba(40, 167, 69, 0.8);
+             color: whit e;
+             border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+
+        .add-to-cart:hover {
+            background-color: rgba(40, 167, 69, 1);
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            background: rgba(255, 255, 255, 0.5);
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        form label {
+            margin-bottom: 5px;
+            color: rgba(51, 51, 51, 0.9);
+        }
+
+        form input {
+            margin-bottom: 15px;
+            padding: 10px;
+            border: 1px solid rgba(51, 51, 51, 0.5);
+            border-radius: 5px;
+        }
+
+        form button {
+            padding: 10px;
+            background: rgba(51, 51, 51, 0.8);
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background: rgba(51, 51, 51, 1);
+        }
+
+        #reservation-confirmation {
+            margin-top: 20px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.6);
+            padding: 15px;
+            border-radius: 5px;
+            border: 2px solid rgba(40, 167, 69, 0.8);
+            color: rgba(51, 51, 51, 0.9);
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px 0;
+            background: rgba(51, 51, 51, 0.8);
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        /* Cart Styles */
+        #cart {
+            margin: 20px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 5px;
+            border: 2px solid rgba(51, 51, 51, 0.4);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        #cart-items {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 20px;
+        }
+
+        #cart-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        #cart-item h3 {
+            margin: 0;
+        }
+
+        #cart-total {
+            font-weight: bold;
+            font-size: 24px;
+        }
+
+        #empty-cart {
+            padding: 10px 20px;
+            background-color: rgba(40, 167, 69, 0.8);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>VIKAS KITCHEN😋</h1>
+        <nav>
+            <ul>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#reservation">DINE IN</a></li>
+                <li><a href="#location">Location</a></li>
+                <li><a href="RW.html">REVIWES</a></li>
+                <li><a href="#cart"> view-Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="menu">
+        <h2>Today's our Special!!</h2>
+        <div class="menu-item">
+            <img src="SANDWISH.jpeg.jpg" alt="SANDWISH">
+            <h3>SANDWISH</h3>
+            <p class="price">RS.149.00</p>
+            <button class="add-to-cart" data-name="SANDWISH" data-price="149.00">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <img src="PIZZA.jpeg.jpg" alt="PIZZA">
+            <h3>PIZZA</h3>
+            <p class="price">RS.249.00</p>
+            <button class="add-to-cart" data-name="PIZZA" data-price="249.00">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <img src="TEPLA.jpeg.jpg" alt="THEPLA">
+            <h3>TEPLA</h3>
+            <p class="price">RS.99.00</p>
+            <button class="add-to-cart" data-name="TEPLA" data-price="99.00">Add to Cart</button>
+        </div><div class="menu-item">
+            <img src="panner.webp" alt="PANNER">
+            <h3>PANNER</h3>
+            <p class="price">RS.199.00</p>
+            <button class="add-to-cart" data-name="PANNER" data-price="199.00">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <img src="noodles.webp" alt="NOODLES">
+            <h3>NOODLES</h3>
+            <p class="price">RS.129.00</p>
+            <button class="add-to-cart" data-name="NOODLES" data-price="129.00">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <img src="BURGER.webp" alt="BURGER">
+            <h3>BURGER</h3>
+            <p class="price">RS.129.00</p>
+            <button class="add-to-cart" data-name="BURGER" data-price="129.00">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <img src="CD.jpeg.jpg" alt="CD">
+            <h3>RAWS</h3>
+            <p class="price">RS.49.00</p>
+            <button class="add-to-cart" data-name="RAWS" data-price="49.00">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <img src="PEPSI.jpeg.jpg" alt="PEPSI">
+            <h3>PEPSI</h3>
+            <p class="price">RS.49.00</p>
+            <button class="add-to-cart" data-name="PEPSI" data-price="49.00">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <img src="THUMBS.jpeg.jpg" alt="THUMBS-UP">
+            <h3>THUMBS-UP</h3>
+            <p class="price">RS.49.00</p>
+            <button class="add-to-cart" data-name="THUMBS-UP" data-price="49.00">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <img src="ICE CREAM.jpeg.jpg" alt="ICE-CREAM">
+            <h3>ICE-CREAM</h3>
+            <p class="price">RS.119.00</p>
+            <button class="add-to-cart" data-name="ICE-CREAM" data-price="119.00">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <img src="JUICE.jpeg.jpg" alt="JUICE">
+            <h3>JUICES </h3>
+            <p class="price">RS.179.00</p>
+            <button class="add-to-cart" data-name="JUICES" data-price="179.00">Add to Cart</button>
+        </div><div class="menu-item">
+            <img src="DESSERT.jpeg.jpg" alt="DESSERT">
+            <h3>DESSERT</h3>
+            <p class="price">RS.179.00</p>
+            <button class="add-to-cart" data-name="DESSERT" data-price="179.00">Add to Cart</button>
+        </div><div class="menu-item">
+            <img src="SALAD1.jpeg.jpg" alt="SALAD">
+            <h3>SALAD </h3>
+            <p class="price">RS.109.00</p>
+            <button class="add-to-cart" data-name="SALAD" data-price="109.00">Add to Cart</button>
+        </div>
+    
+    </section>
+
+    <section id="reservation">
+        <h2>Reservation</h2>
+        <form action="#" method="post" id="reservation-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="datetime">Date and Time:</label>
+            <input type="datetime-local" id="datetime" name="datetime" required>
+            <label for="guests">Number of Guests:</label>
+            <input type="number" id="guests" name="guests" required>
+            <button type="submit">Reserve</button>
+        </form>
+
+        <div id="reservation-confirmation" style="display:none;">
+            <h3>Reservation Confirmed!</h3>
+            <p>Thank you for your reservation. We look forward to serving you!</p>
+        </div>
+    </section>
+    <section id="location">
+        <h2>Our Location</h2>
+        <iframe
+         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d118156.89113209175!2d73.25439602779616!3d22.262724824855113!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395fdbb1f30ac4b1%3A0xa3258bbeb6564fd5!2sWaghodia%2C%20Gujarat%20391760!5e0!3m2!1sen!2sin!4v1739038905014!5m2!1sen!2sin" width="450" height="300" stye="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <p> WC ,students famous spot,391760</p>
+    </section>
+    <!--section id="testimonials">
+        <h2>Customer Testimonials</h2>
+        <blockquote>
+            <p>"This is the best restaurant in town!" - Customer Name</p>
+        </blockquote>
+    
+    </section-->
+
+    <section id="cart">
+        <h2>Your Cart</h2>
+        <div id="cart-items"></div>
+        <p id="cart-total">Total: RS0.00</p>
+        <button id="empty-cart">Empty Cart</button>
+    </section>
+    <script>
+        // JavaScript for handling reservation form submission and confirmation
+        document.getElementById('reservation-form').addEventListener('submit', function(event) {
+            event.preventDefault(); // Prevent page refresh
+            document.getElementById('reservation-confirmation').style.display = 'block';
+            this.reset(); // Reset the form
+        });
+
+        // JavaScript for cart functionality
+        const cartItemsElement = document.getElementById('cart-items');
+        const cartTotalElement = document.getElementById('cart-total');
+        const emptyCartButton = document.getElementById('empty-cart');
+
+        let cart = [];
+
+        document.querySelectorAll('.add-to-cart').forEach(button => {
+            button.addEventListener('click', () => {
+                const itemName = button.getAttribute('data-name');
+                const itemPrice = parseFloat(button.getAttribute('data-price'));
+                const cartItem = { name: itemName, price: itemPrice };
+                cart.push(cartItem);
+                updateCart();
+                alert('$ {itemName} has been added to your cart.');
+            });
+        });
+
+        emptyCartButton.addEventListener('click', () => {
+            cart = [];
+            updateCart();
+        });
+
+        function updateCart() {
+            cartItemsElement.innerHTML = '';
+            let total = 0;
+            cart.forEach(item => {
+                const li = document.createElement('li');
+                li.textContent = '${item.name} - RS ${item.price.toFixed(2)}';
+                  total += item.price;
+                const removeButton = document.createElement('button');
+                removeButton.textContent = "Remove";
+                removeButton.onclick = () => {
+                    cart.splice(cart.indexOf(item), 1);
+                    updateCart();
+                };
+                li.appendChild(removeButton);
+                cartItemsElement.appendChild(li);
+            });
+            cartTotalElement.textContent = 'Total:RS${Total.toFixed(2)}';
+        }
+    </script>
+    <footer>
+        <p>© 2025 VIKAS KITCHEN😋. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
